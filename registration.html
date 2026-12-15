@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header__inner">
+        <a href="index.html" class="logo">TechStore</a>
+        <nav>
+            <ul class="nav__list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container section">
+    <h1>Регистрация пользователя</h1>
+
+    <form id="registrationForm" class="form">
+
+        <label for="regName">ФИО / Логин</label>
+        <input type="text" id="regName" required
+               placeholder="Введите имя">
+
+        <label for="regEmail">Электронная почта</label>
+        <input type="email" id="regEmail" required
+               placeholder="example@mail.com">
+
+        <label for="regPhone">Телефон</label>
+        <input type="tel" id="regPhone" required
+               placeholder="+7 700 000 00 00">
+
+        <label for="regPassword">Пароль</label>
+        <input type="password" id="regPassword"
+               minlength="6" required>
+
+        <label for="regRepeat">Повторите пароль</label>
+        <input type="password" id="regRepeat" required>
+
+        <label for="role">Категория пользователя</label>
+        <select id="role" required>
+            <option value="">Выберите категорию</option>
+            <option value="customer">Покупатель</option>
+            <option value="student">Студент</option>
+        </select>
+
+        <label class="checkbox-label">
+            <input type="checkbox" id="agreement" required>
+            Я согласен с условиями
+        </label>
+
+        <button type="submit" class="button">
+            Зарегистрироваться
+        </button>
+    </form>
+
+    <p id="registrationResult" class="result"
+       aria-live="polite"></p>
+</main>
+
+<footer class="footer">
+    <p>© 2026 TechStore. Учебный проект.</p>
+</footer>
+
+</body>
+</html>

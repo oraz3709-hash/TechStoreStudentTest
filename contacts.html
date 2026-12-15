@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container header__inner">
+        <a href="index.html" class="logo">TechStore</a>
+        <nav>
+            <ul class="nav__list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+        <a href="registration.html" class="cart">Регистрация</a>
+    </div>
+</header>
+
+<main class="container section">
+    <h1>Обратная связь</h1>
+
+    <form id="feedbackForm" class="form">
+
+        <label for="feedbackName">Имя</label>
+        <input type="text" id="feedbackName" required>
+
+        <label for="feedbackEmail">Email</label>
+        <input type="email" id="feedbackEmail" required>
+
+        <label for="feedbackPhone">Телефон</label>
+        <input type="tel" id="feedbackPhone" required>
+
+        <label for="subject">Тема обращения</label>
+        <select id="subject" required>
+            <option value="">Выберите тему</option>
+            <option value="order">Вопрос о заказе</option>
+            <option value="product">Вопрос о товаре</option>
+            <option value="other">Другое</option>
+        </select>
+
+        <label for="message">Сообщение</label>
+        <textarea id="message" rows="5"
+                  placeholder="Введите сообщение"
+                  required></textarea>
+
+        <button type="submit" class="button">
+            Отправить сообщение
+        </button>
+    </form>
+
+    <p id="feedbackResult" class="result"
+       aria-live="polite"></p>
+</main>
+
+<footer class="footer">
+    <p>© 2026 TechStore. Учебный проект.</p>
+</footer>
+
+</body>
+</html>
